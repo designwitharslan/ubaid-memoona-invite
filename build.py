@@ -1,6 +1,6 @@
 """Builds the two invitation pages from the single source page.
 Run:  python3 build.py   (source: src/invitation.html)"""
-import re, pathlib
+import os, re, pathlib
 root=pathlib.Path(__file__).parent
 src=(root/'src'/'invitation.html').read_text()
 BLANK="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
@@ -33,9 +33,10 @@ def one(h,name):
     h=re.sub(r'<title>.*?</title>\n<meta name="claude:search" content="[^"]*">',lambda m:head,h,count=1,flags=re.S)
     assert 'claude:search' not in h and 'VARIANT' not in h
     return h
+SITE=os.environ.get('SITE_URL','https://designwitharslan.github.io/ubaid-memoona-invite')
 for name in VAR:
-    (root/name/'index.html').write_text(one(src,name)); print('built',name)
-(root/'index.html').write_text('''<!DOCTYPE html>
+    (root/name/'index.html').write_text(one(src,name).replace('__SITE__',SITE)); print('built',name)
+(root/'index.html').write_text(('''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ubaid weds Memoona · Wedding Invitation</title>
 <meta name="robots" content="noindex">
@@ -46,4 +47,4 @@ for name in VAR:
 <link rel="icon" type="image/png" href="favicon.png">
 </head><body style="background:#3a0817;color:#f1dea6;font-family:serif;text-align:center;padding:40px">
 <p><a style="color:#f1dea6" href="portrait/">Open the invitation</a></p></body></html>
-''')
+''').replace('__SITE__',SITE))

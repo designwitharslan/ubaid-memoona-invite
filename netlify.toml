@@ -1,4 +1,4 @@
-# Netlify: no framework. The build step only writes the site's own address into the link-preview tags.
+# Only used if the site is also deployed on Netlify: rebuilds the pages with that site's own address in the link-preview tags.
 [build]
   publish = "."
-  command = "sed -i \"s|__SITE__|${URL}|g\" index.html portrait/index.html marble/index.html"
+  command = "SITE_URL=$URL python3 build.py"

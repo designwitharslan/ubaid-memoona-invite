@@ -7,13 +7,14 @@ Two designs of the same invitation, each at its own address:
 
 The root address forwards to `/portrait/`.
 
-## Deploying on Netlify
+## Hosting
 
-1. Add new site, import this repository.
-2. Leave the settings as they are. `netlify.toml` sets the publish folder to the repository root and runs one command that writes the site's own address into the link-preview tags.
-3. After the first deploy the two links are `https://YOUR-SITE.netlify.app/portrait/` and `https://YOUR-SITE.netlify.app/marble/`.
+The site is served by GitHub Pages from the `main` branch, root folder:
 
-If you deploy by drag and drop instead, the build command does not run. Replace `__SITE__` in the three `index.html` files with your site address so the link previews show their image.
+- https://designwitharslan.github.io/ubaid-memoona-invite/portrait/
+- https://designwitharslan.github.io/ubaid-memoona-invite/marble/
+
+The link-preview tags carry that address. To host somewhere else, run `SITE_URL=https://your-address python3 build.py` and publish the folder. `netlify.toml` does this automatically on Netlify.
 
 ## Editing
 
