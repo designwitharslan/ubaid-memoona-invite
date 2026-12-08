@@ -35,8 +35,7 @@ img{display:block;max-width:100%;height:auto}
 .f-l i{--t:.5;clip-path:polygon(0 0,54% 50%,0 100%)}
 .f-r i{--t:.46;clip-path:polygon(100% 0,46% 50%,100% 100%)}
 .f-b i{--t:.38;clip-path:polygon(0 100%,50% 42%,100% 100%)}
-.liner{position:absolute;inset:0;background:linear-gradient(rgba(18,2,7,.74),rgba(18,2,7,.86)),#2a0610 url(art/paper.jpg) center/cover;box-shadow:inset 0 0 0 1px rgba(201,162,78,.25);transition:opacity 1.5s ease 2.5s}
-.pocket{position:absolute;inset:0;transition:transform 3.6s cubic-bezier(.55,0,.25,1) 3.3s}
+.pocket{position:absolute;inset:0;transition:transform 3.6s cubic-bezier(.55,0,.25,1) 3s}
 .pocket .flap{transition:none}
 .f-t{transform-origin:top;transition:transform 2.6s cubic-bezier(.55,0,.25,1) .45s,filter 2.6s ease .45s}
 .f-t i{--t:.3;clip-path:polygon(0 0,100% 0,50% 58%)}
@@ -48,11 +47,9 @@ img{display:block;max-width:100%;height:auto}
 #gate.open .seal{opacity:0;scale:.7;pointer-events:none;animation:none}
 #gate.open .tap{opacity:0}
 #gate.open .f-t{transform:rotateX(178deg);filter:drop-shadow(0 5px 12px rgba(0,0,0,.55)) brightness(.6)}
-#gate.open .liner{opacity:0}
 #gate.open .pocket{transform:translateY(106%)}
 </style>
 <div id="gate">
-  <div class="liner"></div>
   <div class="pocket">
     <div class="flap f-l"><i></i></div>
     <div class="flap f-r"><i></i></div>
@@ -481,7 +478,7 @@ var gate=$('gate');
 function openGate(){
   if(gate.classList.contains('open'))return;
   gate.classList.add('open','gone');document.body.classList.add('opened');openSound();
-  setTimeout(function(){$('hero').classList.add('play')},reduce?0:2700);
+  setTimeout(function(){$('hero').classList.add('play')},reduce?0:2200);
   setTimeout(function(){document.body.classList.remove('locked');burst=60},reduce?0:5600);
 }
 $('seal').addEventListener('click',openGate);
