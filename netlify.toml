@@ -1,0 +1,4 @@
+# Netlify: no framework. The build step only writes the site's own address into the link-preview tags.
+[build]
+  publish = "."
+  command = "sed -i \"s|__SITE__|${URL}|g\" index.html portrait/index.html marble/index.html"
