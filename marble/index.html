@@ -333,36 +333,20 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
 
 <!-- CONTACT -->
 <style>
-body[data-f] .dark.help{background:linear-gradient(rgba(96,14,38,.88),rgba(52,7,20,.95)),#3a0817 url(../art/paper.jpg) center/100% auto;color:#f1dea6;border-top:0}
-body[data-f] .dark.help .eyebrow,body[data-f] .dark.help .orn{color:#d8b65c}
-body[data-f] .dark.help h2{color:#fbf3e4}
-body[data-f] .dark.help .note{color:#e6d3c0}
-.tels{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*14);margin-top:calc(var(--u)*30)}
-.tel{position:relative;padding:calc(var(--u)*34) calc(var(--u)*8) calc(var(--u)*18);border-radius:calc(var(--u)*120) calc(var(--u)*120) calc(var(--u)*8) calc(var(--u)*8);background:linear-gradient(180deg,#fffaf0,#f1e3c6);color:var(--emerald);box-shadow:0 calc(var(--u)*14) calc(var(--u)*28) rgba(0,0,0,.35)}
-.tel::before{content:"";position:absolute;inset:calc(var(--u)*6);border:1px solid rgba(168,132,47,.7);border-radius:calc(var(--u)*114) calc(var(--u)*114) calc(var(--u)*4) calc(var(--u)*4);pointer-events:none}
-.tel .ring{display:grid;place-items:center;width:calc(var(--u)*46);height:calc(var(--u)*46);margin:0 auto;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 calc(var(--u)*3) #fffaf0,0 0 0 calc(var(--u)*4) #a8842f}
-.tel svg{width:46%;fill:#f1dea6}
-.tel b{display:block;margin-top:calc(var(--u)*16);font:400 calc(var(--u)*17)/1.2 var(--caps);letter-spacing:.06em;font-variant-numeric:tabular-nums}
-.acts{position:relative;display:grid;gap:calc(var(--u)*7);margin:calc(var(--u)*14) calc(var(--u)*12) 0}
-.acts a{padding:calc(var(--u)*10) 0;border:1px solid var(--emerald);color:var(--emerald);text-decoration:none;font:400 calc(var(--u)*9.5)/1 var(--caps);letter-spacing:.22em;text-transform:uppercase}
-.acts a:first-child{background:var(--emerald);color:#f1dea6}
+.tels{display:grid;gap:calc(var(--u)*22);margin-top:calc(var(--u)*30)}
+.tel+.tel{padding-top:calc(var(--u)*22);border-top:1px solid rgba(168,132,47,.4);margin:0 22%}
+.tel:first-child{margin:0 22%}
+.tel b{display:block;font:400 calc(var(--u)*22)/1.2 var(--caps);letter-spacing:.08em;font-variant-numeric:tabular-nums;color:var(--emerald)}
+.acts{display:flex;justify-content:center;gap:calc(var(--u)*18);margin-top:calc(var(--u)*10)}
+.acts a{color:#a8842f;text-decoration:none;font:400 calc(var(--u)*10)/1 var(--caps);letter-spacing:.24em;text-transform:uppercase;padding:calc(var(--u)*6) 0;border-bottom:1px solid currentColor}
 </style>
-<section class="dark help">
-  <span class="eyebrow">Questions about the day?</span>
-  <h2>We are <em>a call away</em></h2>
+<section class="dark">
+  <span class="eyebrow">For any help</span>
+  <h2>Contacts</h2>
   <div class="orn"><i></i></div>
-  <p class="note">For directions, timings or anything else, reach the family on either number.</p>
   <div class="tels">
-    <div class="tel">
-      <span class="ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.15.4 2.35.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></span>
-      <b>0333 6703636</b>
-      <div class="acts"><a href="tel:03336703636">Call</a><a href="https://wa.me/923336703636">WhatsApp</a></div>
-    </div>
-    <div class="tel">
-      <span class="ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.15.4 2.35.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></span>
-      <b>0322 7700369</b>
-      <div class="acts"><a href="tel:03227700369">Call</a><a href="https://wa.me/923227700369">WhatsApp</a></div>
-    </div>
+    <div class="tel"><b>0333 6703636</b><div class="acts"><a href="tel:03336703636">Call</a><a href="https://wa.me/923336703636">WhatsApp</a></div></div>
+    <div class="tel"><b>0322 7700369</b><div class="acts"><a href="tel:03227700369">Call</a><a href="https://wa.me/923227700369">WhatsApp</a></div></div>
   </div>
 </section>
 
