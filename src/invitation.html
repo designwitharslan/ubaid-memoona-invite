@@ -221,7 +221,7 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
 <!-- EVENTS -->
 <style>
 .bleed{margin:0 calc(var(--u)*-24)}
-.track{display:flex;gap:calc(var(--u)*14);overflow-x:auto;scroll-snap-type:x mandatory;padding:calc(var(--u)*8) 12% calc(var(--u)*20);margin-top:calc(var(--u)*24);scrollbar-width:none}
+.track{display:flex;gap:calc(var(--u)*14);overflow-x:auto;scroll-snap-type:x mandatory;padding:calc(var(--u)*8) 12% calc(var(--u)*64);margin-top:calc(var(--u)*24);scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
 .ev{flex:0 0 76%;min-width:0;scroll-snap-align:center;position:relative;padding:calc(var(--u)*60) calc(var(--u)*20) calc(var(--u)*26);border-radius:calc(var(--u)*170) calc(var(--u)*170) calc(var(--u)*12) calc(var(--u)*12);text-align:center;color:var(--ink);background:var(--ivory);box-shadow:0 calc(var(--u)*12) calc(var(--u)*26) rgba(0,0,0,.4)}
 .ev::before{content:"";position:absolute;inset:calc(var(--u)*7);border:1px solid currentColor;opacity:.4;border-radius:calc(var(--u)*163) calc(var(--u)*163) calc(var(--u)*7) calc(var(--u)*7);pointer-events:none}
@@ -236,7 +236,7 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
 .sw{display:inline-flex;gap:calc(var(--u)*5);vertical-align:middle;margin-left:calc(var(--u)*4)}
 .sw i{width:calc(var(--u)*13);height:calc(var(--u)*13);border-radius:50%;border:1px solid rgba(0,0,0,.25)}
 .ev a{display:inline-block;margin-top:calc(var(--u)*18);padding:calc(var(--u)*10) calc(var(--u)*18);border:1px solid currentColor;color:inherit;text-decoration:none;font:400 calc(var(--u)*10)/1 var(--caps);letter-spacing:.2em;text-transform:uppercase}
-.nav{display:flex;justify-content:center;align-items:center;gap:calc(var(--u)*14)}
+.nav{position:relative;display:flex;justify-content:center;align-items:center;gap:calc(var(--u)*14);margin-top:calc(var(--u)*-36)}
 .nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:none;color:var(--gold2);font-size:18px}
 .dots{display:flex;gap:8px}
 .dots i{width:7px;height:7px;rotate:45deg;background:rgba(201,162,78,.3);transition:background .3s}
