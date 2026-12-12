@@ -28,16 +28,16 @@ img{display:block;max-width:100%;height:auto}
 
 <!-- ENVELOPE -->
 <style>
-#gate{position:fixed;top:0;bottom:0;left:50%;width:min(100vw,480px);transform:translateX(-50%);z-index:50;overflow:hidden;perspective:1400px;transition:visibility 0s 7.2s}
+#gate{position:fixed;top:0;bottom:0;left:50%;width:min(100vw,480px);transform:translateX(-50%);z-index:50;overflow:hidden;perspective:1400px;transition:visibility 0s 5.8s}
 #gate.gone{visibility:hidden;pointer-events:none}
 .flap{position:absolute;inset:0;filter:drop-shadow(0 5px 12px rgba(0,0,0,.55));transition:transform 4.6s cubic-bezier(.45,0,.4,1) 1.6s}
 .flap i{position:absolute;inset:0;background:linear-gradient(rgba(38,4,13,var(--t)),rgba(38,4,13,var(--t))),#5a0f24 url(art/paper.jpg) center/cover}
 .f-l i{--t:.5;clip-path:polygon(0 0,54% 50%,0 100%)}
 .f-r i{--t:.46;clip-path:polygon(100% 0,46% 50%,100% 100%)}
 .f-b i{--t:.38;clip-path:polygon(0 100%,50% 42%,100% 100%)}
-.pocket{position:absolute;inset:0;transition:transform 3.6s cubic-bezier(.55,0,.25,1) 3s}
+.pocket{position:absolute;inset:0;transition:transform 3.4s cubic-bezier(.5,0,.2,1) 1.45s}
 .pocket .flap{transition:none}
-.f-t{transform-origin:top;transition:transform 2.6s cubic-bezier(.55,0,.25,1) .45s,filter 2.6s ease .45s}
+.f-t{transform-origin:top;transition:transform 2.8s cubic-bezier(.3,0,.3,1) .15s,filter 2.8s ease .15s}
 .f-t i{--t:.3;clip-path:polygon(0 0,100% 0,50% 58%)}
 .seal img{width:100%}
 .seal::after{content:"";position:absolute;inset:9%;border-radius:50%;background:linear-gradient(115deg,transparent 40%,rgba(255,248,214,.6) 50%,transparent 60%) 100% 0/300% 100%;mix-blend-mode:screen;animation:sheen 4.5s ease-in-out infinite}
@@ -69,7 +69,7 @@ img{display:block;max-width:100%;height:auto}
 <audio id="bgm" src="music.mp3" loop preload="auto"></audio>
 <audio id="sfx" src="open.mp3" preload="auto"></audio>
 <button id="music" hidden aria-label="Play music" aria-pressed="false"><i></i></button>
-<canvas id="petals" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40"></canvas>
+<canvas id="petals" aria-hidden="true" style="position:fixed;top:0;left:50%;width:min(100vw,480px);height:100%;transform:translateX(-50%);pointer-events:none;z-index:40"></canvas>
 
 <main>
 <!-- CARD -->
@@ -109,7 +109,7 @@ main{width:min(100vw,480px);margin:0 auto;background:var(--deep);overflow:hidden
 .hero[data-f="e"] .month{display:block;margin-top:calc(var(--u)*11);font:400 calc(var(--u)*10)/1 var(--caps);letter-spacing:.32em;text-transform:uppercase;color:#a8842f}
 .hero[data-f="e"] .names small{display:inline;margin:0 .55em;vertical-align:middle}
 .hero[data-f="e"] .names small:first-child{display:none}
-.opened .card>.names{animation:write 2.4s cubic-bezier(.45,0,.15,1) calc(4.8s + var(--i)*.22s) both,sheen 6s ease-in-out 8.2s infinite}
+.opened .card>.names{animation:write 2.4s cubic-bezier(.45,0,.15,1) calc(3.5s + var(--i)*.22s) both,sheen 6s ease-in-out 6.9s infinite}
 @keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 .hero[data-f="e"].play .card>.names{animation:write 2.4s cubic-bezier(.45,0,.15,1) 2.2s both,sheen 6s ease-in-out 4.2s infinite}
 @keyframes settle{from{opacity:0;letter-spacing:.08em;filter:blur(4px)}}
@@ -139,7 +139,7 @@ main{width:min(100vw,480px);margin:0 auto;background:var(--deep);overflow:hidden
 .card .rule{transform-origin:center}
 .tw{position:absolute;width:calc(var(--u)*4);height:calc(var(--u)*4);border-radius:50%;background:radial-gradient(circle,#fff6d2,#e2bd63 55%,transparent 70%);box-shadow:0 0 calc(var(--u)*8) rgba(241,222,166,.9);opacity:.15;animation:tw 3.2s ease-in-out infinite;pointer-events:none}
 @keyframes tw{50%{opacity:1;scale:1.5}}
-.opened .card>*{animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(4.8s + var(--i)*.22s)}
+.opened .card>*{animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(3.5s + var(--i)*.22s)}
 @keyframes rise{from{opacity:0;transform:translateY(calc(var(--u)*12))}}
 .sample{position:absolute;left:0;right:0;bottom:calc(var(--u)*10);text-align:center;font:400 calc(var(--u)*11)/1.2 var(--serif);color:var(--gold2);opacity:.8}
 </style>
@@ -252,16 +252,18 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
     <article class="ev mehndi">
       <p class="u" lang="ur">مہندی</p><h3>Mehndi</h3>
       <dl>
-        <div><dt>When</dt><dd>Friday, 8 January 2027</dd></div>
-        <div><dt>Time and venue</dt><dd>To be confirmed</dd></div>
+        <div><dt>When</dt><dd>Friday, 8 January 2027<br>Time to be confirmed</dd></div>
+        <div><dt>Where</dt><dd>Manzar Farm House</dd></div>
       </dl>
+      <a href="https://maps.app.goo.gl/5ZhtjkKuXwk7ssHk8">View on map</a>
     </article>
     <article class="ev barat">
       <p class="u" lang="ur">بارات</p><h3>Barat</h3>
       <dl>
-        <div><dt>When</dt><dd>Saturday, 9 January 2027</dd></div>
-        <div><dt>Time and venue</dt><dd>To be confirmed</dd></div>
+        <div><dt>When</dt><dd>Saturday, 9 January 2027<br>Time to be confirmed</dd></div>
+        <div><dt>Where</dt><dd>De Flores Marquee, Plot 417-422, behind LDA Sports Complex, Block D2, Johar Town, Lahore</dd></div>
       </dl>
+      <a href="https://www.google.com/maps/search/?api=1&query=De+Flores+Marquee+Block+D2+Johar+Town+Lahore">View on map</a>
     </article>
     <article class="ev walima">
       <p class="u" lang="ur">ولیمہ</p><h3>Walima</h3>
@@ -479,8 +481,8 @@ var gate=$('gate');
 function openGate(){
   if(gate.classList.contains('open'))return;
   gate.classList.add('open','gone');document.body.classList.add('opened');openSound();
-  setTimeout(function(){$('hero').classList.add('play')},reduce?0:2200);
-  setTimeout(function(){document.body.classList.remove('locked');burst=60},reduce?0:5600);
+  setTimeout(function(){$('hero').classList.add('play')},reduce?0:1300);
+  setTimeout(function(){document.body.classList.remove('locked');burst=26;if(window.petalKick)petalKick()},reduce?0:4300);
 }
 $('seal').addEventListener('click',openGate);
 $('replay').addEventListener('click',function(){
@@ -488,11 +490,11 @@ $('replay').addEventListener('click',function(){
   $('hero').classList.remove('play');gate.style.transition='none';gate.classList.remove('open','gone');void gate.offsetWidth;gate.style.transition='';$('seal').focus();
 });
 
-/* design: portrait by default, marble when the address ends in #marble */
-var VARIANT=location.hash==='#marble'?'d':'e';
+/* design: marble by default, portrait when the address ends in #portrait */
+var VARIANT=location.hash==='#portrait'?'e':'d';
 (function(){
-  function apply(){var f=location.hash==='#marble'?'d':'e';document.body.dataset.f=f;$('hero').dataset.f=f}
-  if(VARIANT==='d')apply();
+  function apply(){var f=location.hash==='#portrait'?'e':'d';document.body.dataset.f=f;$('hero').dataset.f=f}
+  apply();
   addEventListener('hashchange',apply);
 })();
 
@@ -506,19 +508,20 @@ var VARIANT=location.hash==='#marble'?'d':'e';
 (function(){
   if(reduce)return;
   var c=$('petals'),x=c.getContext('2d'),W,H,d=Math.min(devicePixelRatio||1,2),P=[],cols=['#b3243f','#e0667c','#f1dea6','#c9a24e','#fff4dc','#e79a22'];
-  function size(){W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
+  function size(){W=c.clientWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
   size();addEventListener('resize',size);
-  function mk(top){return{x:Math.random()*W,y:top?-20:Math.random()*H,r:4+Math.random()*6,vy:.35+Math.random()*.8,vx:-.3+Math.random()*.6,a:Math.random()*6.3,va:.01+Math.random()*.03,c:cols[Math.floor(Math.random()*cols.length)]}}
-  for(var i=0;i<5;i++)P.push(mk(false));
+  function mk(top){return{x:Math.random()*W,y:top?-20:Math.random()*H,r:4+Math.random()*6,vy:.9+Math.random()*.9,vx:-.3+Math.random()*.6,a:Math.random()*6.3,va:.01+Math.random()*.03,c:cols[Math.floor(Math.random()*cols.length)]}}
+  var running=false;
   function tick(){
     x.clearRect(0,0,W,H);
     if(burst>0&&P.length<20){P.push(mk(true));burst--}
     for(var i=P.length-1;i>=0;i--){var p=P[i];p.y+=p.vy;p.x+=p.vx+Math.sin(p.a)*.5;p.a+=p.va;
-      if(p.y>H+20){if(P.length>5){P.splice(i,1);continue}P[i]=mk(true);continue}
+      if(p.y>H+20){P.splice(i,1);continue}
       x.save();x.translate(p.x,p.y);x.rotate(p.a);x.globalAlpha=.8;x.fillStyle=p.c;
       x.beginPath();x.moveTo(0,-p.r);x.bezierCurveTo(p.r,-p.r*.6,p.r*.7,p.r*.8,0,p.r);x.bezierCurveTo(-p.r*.7,p.r*.8,-p.r,-p.r*.6,0,-p.r);x.fill();x.restore()}
+    if(burst<=0&&!P.length){running=false;x.clearRect(0,0,W,H);return}
     requestAnimationFrame(tick)}
-  tick();
+  window.petalKick=function(){if(!running){running=true;tick()}};
 })();
 
 /* events scroller */
@@ -551,9 +554,9 @@ var goEvent=(function(){
 
 /* timings: a clock whose hands swing to each moment of the chosen day */
 (function(){
-  /* PLACEHOLDER timings for Mehndi and Barat: replace with the real ones */
-  var D=[{n:'Mehndi',w:'Friday, 8 January',m:[[20,0,'Guests arrive','Mehndi evening'],[21,30,'Dinner','Mehndi evening']]},
-         {n:'Barat',w:'Saturday, 9 January',m:[[19,0,'Arrival of the Barat','Barat evening'],[20,0,'Nikah','Barat evening'],[21,30,'Dinner','Barat evening']]},
+  /* PLACEHOLDER times for Mehndi and Barat (venues are real): replace with the real times */
+  var D=[{n:'Mehndi',w:'Friday, 8 January',m:[[20,0,'Guests arrive','Manzar Farm House'],[21,30,'Dinner','Manzar Farm House']]},
+         {n:'Barat',w:'Saturday, 9 January',m:[[17,0,'Sehra bandi','At home'],[19,0,'Arrival of the Barat','De Flores Marquee, Johar Town'],[20,0,'Nikah','De Flores Marquee, Johar Town'],[21,30,'Dinner','De Flores Marquee, Johar Town']]},
          {n:'Walima',w:'Sunday, 10 January',m:[[19,0,'Reception of guests','Bahria Grand Marquee, Bahria Town'],[20,0,'Dinner','Served at the marquee']]}];
   var tk=$('ticks'),NS='http://www.w3.org/2000/svg';
   for(var i=0;i<60;i++){var l=document.createElementNS(NS,'path'),big=i%5===0;l.setAttribute('d','M110 '+(big?14:16)+'v'+(big?9:4));l.setAttribute('class',big?'tk big':'tk');l.setAttribute('transform','rotate('+i*6+' 110 110)');tk.appendChild(l)}

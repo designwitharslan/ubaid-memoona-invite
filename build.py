@@ -8,7 +8,7 @@ VAR={'portrait':('e','A line portrait of the couple on ivory','og-portrait.jpg')
      'marble':('d','A Mughal marble inlay arch','og-marble.jpg')}
 def one(h,name):
     f,_,og=VAR[name]
-    a=h.index('/* design: portrait by default'); b=h.index('/* gold twinkles on the card */')
+    a=h.index('/* design: '); b=h.index('/* gold twinkles on the card */')
     h=h[:a]+h[b:]
     h=h.replace('<body class="locked" data-f="e">','<body class="locked" data-f="%s">'%f)
     h=h.replace('<div class="hero" id="hero" data-f="e" data-art="couple-c.webp">','<div class="hero" id="hero" data-f="%s" data-art="couple-c.webp">'%f)
