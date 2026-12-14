@@ -249,7 +249,7 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
 .ev .times span{font:italic 400 calc(var(--u)*17)/1.15 var(--serif)}
 .ev .where{margin-top:calc(var(--u)*14)}
 .ev .where b{display:block;font:500 calc(var(--u)*17)/1.25 var(--serif)}
-.ev .where span{display:block;max-width:calc(var(--u)*232);margin:calc(var(--u)*5) auto 0;font-size:calc(var(--u)*13);line-height:1.4;opacity:.75}
+.ev .where span{display:block;max-width:calc(var(--u)*200);text-wrap:balance;margin:calc(var(--u)*5) auto 0;font-size:calc(var(--u)*13);line-height:1.4;opacity:.75}
 .sw{display:inline-flex;gap:calc(var(--u)*5);vertical-align:middle;margin-left:calc(var(--u)*4)}
 .sw i{width:calc(var(--u)*13);height:calc(var(--u)*13);border-radius:50%;border:1px solid rgba(0,0,0,.25)}
 .ev a{display:inline-block;margin-top:calc(var(--u)*16);padding:calc(var(--u)*10) calc(var(--u)*18);border:1px solid currentColor;color:inherit;text-decoration:none;font:400 calc(var(--u)*10)/1 var(--caps);letter-spacing:.2em;text-transform:uppercase}
@@ -269,8 +269,8 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
     <article class="ev mehndi">
       <p class="u" lang="ur">مہندی</p><h3>Mehndi</h3>
       <p class="when">Friday · 8 January 2027</p>
-      <ul class="times"><li><time>8:00 pm</time><span>Arrival of guests</span></li><li><time>9:30 pm</time><span>Dinner</span></li></ul>
-      <p class="where"><b>Manzar Farm House</b></p>
+      <ul class="times"><li><time>7 – 10 pm</time><span>Mehndi evening</span></li><li><time>8:00 pm</time><span>Dinner</span></li></ul>
+      <p class="where"><b>Manzar Farm House</b><span>Superior Services Housing Society, Lahore</span></p>
       <a href="https://maps.app.goo.gl/5ZhtjkKuXwk7ssHk8">View on map</a>
     </article>
     <article class="ev walima">
@@ -551,8 +551,7 @@ var goEvent=(function(){
 
 /* timings: a clock whose hands swing to each moment of the chosen day */
 (function(){
-  /* PLACEHOLDER times for Mehndi (venue is real): replace with the real times, here and on the event cards */
-  var D=[{n:'Mehndi',w:'Friday, 8 January',m:[[20,0,'Arrival of guests','Manzar Farm House'],[21,30,'Dinner','Manzar Farm House']]},
+  var D=[{n:'Mehndi',w:'Friday, 8 January',m:[[19,0,'Arrival of guests','Manzar Farm House · until 10:00 pm'],[20,0,'Dinner','Manzar Farm House']]},
          {n:'Walima',w:'Sunday, 10 January',m:[[19,0,'Reception of guests','Bahria Grand Marquee, Bahria Town'],[20,0,'Dinner','Served at the marquee']]}];
   var tk=$('ticks'),NS='http://www.w3.org/2000/svg';
   for(var i=0;i<60;i++){var l=document.createElementNS(NS,'path'),big=i%5===0;l.setAttribute('d','M110 '+(big?14:16)+'v'+(big?9:4));l.setAttribute('class',big?'tk big':'tk');l.setAttribute('transform','rotate('+i*6+' 110 110)');tk.appendChild(l)}

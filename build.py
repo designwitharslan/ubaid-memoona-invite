@@ -24,7 +24,6 @@ def mehndi_walima(h):
     rep('data-d="2" aria-pressed="true">Walima','data-d="1" aria-pressed="true">Walima')
     rep("ev={8:['Mehndi',0],9:['Barat',1],10:['Walima',2]}","ev={8:['Mehndi',0],10:['Walima',1]}")
     h,n=re.subn(r"         \{n:'Barat',.*?\]\]\},\n",'',h,flags=re.S); assert n==1
-    rep('PLACEHOLDER times for Mehndi and Barat (venues are real)','PLACEHOLDER times for Mehndi (venue is real)')
     rep('ma=0,day=2,cur=0','ma=0,day=1,cur=0'); rep('setDay(2,false)','setDay(1,false)'); rep('D[2].m.forEach','D[1].m.forEach')
     h,n=re.subn(r'\n[^\n]*\.ev\.barat\{[^\n]*','',h); assert n==2
     return h
