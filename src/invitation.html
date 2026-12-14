@@ -233,9 +233,17 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
 .ev dl{margin:calc(var(--u)*16) 0 0;display:grid;gap:calc(var(--u)*11)}
 .ev dt{font:400 calc(var(--u)*9)/1 var(--caps);letter-spacing:.24em;text-transform:uppercase;opacity:.75}
 .ev dd{margin:calc(var(--u)*4) 0 0;font-size:calc(var(--u)*15);line-height:1.35}
+.ev .when{margin-top:calc(var(--u)*14);font:400 calc(var(--u)*10)/1 var(--caps);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.ev .times{list-style:none;width:max-content;max-width:100%;margin:calc(var(--u)*14) auto 0;padding:calc(var(--u)*13) calc(var(--u)*4);display:grid;gap:calc(var(--u)*8);border-block:1px solid color-mix(in srgb,currentColor 28%,transparent)}
+.ev .times li{display:grid;grid-template-columns:calc(var(--u)*64) auto;gap:calc(var(--u)*14);align-items:baseline;text-align:left}
+.ev .times time{font:400 calc(var(--u)*11)/1 var(--caps);letter-spacing:.12em;text-transform:uppercase;text-align:right;opacity:.85;font-variant-numeric:tabular-nums}
+.ev .times span{font:italic 400 calc(var(--u)*17)/1.15 var(--serif)}
+.ev .where{margin-top:calc(var(--u)*14)}
+.ev .where b{display:block;font:500 calc(var(--u)*17)/1.25 var(--serif)}
+.ev .where span{display:block;max-width:calc(var(--u)*232);margin:calc(var(--u)*5) auto 0;font-size:calc(var(--u)*13);line-height:1.4;opacity:.75}
 .sw{display:inline-flex;gap:calc(var(--u)*5);vertical-align:middle;margin-left:calc(var(--u)*4)}
 .sw i{width:calc(var(--u)*13);height:calc(var(--u)*13);border-radius:50%;border:1px solid rgba(0,0,0,.25)}
-.ev a{display:inline-block;margin-top:calc(var(--u)*18);padding:calc(var(--u)*10) calc(var(--u)*18);border:1px solid currentColor;color:inherit;text-decoration:none;font:400 calc(var(--u)*10)/1 var(--caps);letter-spacing:.2em;text-transform:uppercase}
+.ev a{display:inline-block;margin-top:calc(var(--u)*16);padding:calc(var(--u)*10) calc(var(--u)*18);border:1px solid currentColor;color:inherit;text-decoration:none;font:400 calc(var(--u)*10)/1 var(--caps);letter-spacing:.2em;text-transform:uppercase}
 .nav{position:relative;display:flex;justify-content:center;align-items:center;gap:calc(var(--u)*14);margin-top:calc(var(--u)*-36)}
 .nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:none;color:var(--gold2);font-size:18px}
 .dots{display:flex;gap:8px}
@@ -251,26 +259,23 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
   <div class="track" id="track" tabindex="0" aria-label="Wedding events">
     <article class="ev mehndi">
       <p class="u" lang="ur">مہندی</p><h3>Mehndi</h3>
-      <dl>
-        <div><dt>When</dt><dd>Friday, 8 January 2027<br>Time to be confirmed</dd></div>
-        <div><dt>Where</dt><dd>Manzar Farm House</dd></div>
-      </dl>
+      <p class="when">Friday · 8 January 2027</p>
+      <ul class="times"><li><time>8:00 pm</time><span>Guests arrive</span></li><li><time>9:30 pm</time><span>Dinner</span></li></ul>
+      <p class="where"><b>Manzar Farm House</b></p>
       <a href="https://maps.app.goo.gl/5ZhtjkKuXwk7ssHk8">View on map</a>
     </article>
     <article class="ev barat">
       <p class="u" lang="ur">بارات</p><h3>Barat</h3>
-      <dl>
-        <div><dt>When</dt><dd>Saturday, 9 January 2027<br>Time to be confirmed</dd></div>
-        <div><dt>Where</dt><dd>De Flores Marquee, Plot 417-422, behind LDA Sports Complex, Block D2, Johar Town, Lahore</dd></div>
-      </dl>
+      <p class="when">Saturday · 9 January 2027</p>
+      <ul class="times"><li><time>6:00 pm</time><span>Barat departs</span></li><li><time>8:00 pm</time><span>Nikah</span></li><li><time>9:30 pm</time><span>Dinner</span></li></ul>
+      <p class="where"><b>De Flores Marquee</b><span>Plot 417-422, behind LDA Sports Complex, Block D2, Johar Town, Lahore</span></p>
       <a href="https://www.google.com/maps/search/?api=1&query=De+Flores+Marquee+Block+D2+Johar+Town+Lahore">View on map</a>
     </article>
     <article class="ev walima">
       <p class="u" lang="ur">ولیمہ</p><h3>Walima</h3>
-      <dl>
-        <div><dt>When</dt><dd>Sunday, 10 January 2027<br>Reception 7:00 pm, dinner 8:00 pm</dd></div>
-        <div><dt>Where</dt><dd>Bahria Grand Marquee, Executive Lodges, Bahria Town, Lahore</dd></div>
-      </dl>
+      <p class="when">Sunday · 10 January 2027</p>
+      <ul class="times"><li><time>7:00 pm</time><span>Reception</span></li><li><time>8:00 pm</time><span>Dinner</span></li></ul>
+      <p class="where"><b>Bahria Grand Marquee</b><span>Executive Lodges, Bahria Town, Lahore</span></p>
       <a href="https://www.google.com/maps/search/?api=1&query=Bahria+Grand+Marquee+Executive+Lodges+Bahria+Town+Lahore">View on map</a>
     </article>
   </div>
@@ -554,9 +559,9 @@ var goEvent=(function(){
 
 /* timings: a clock whose hands swing to each moment of the chosen day */
 (function(){
-  /* PLACEHOLDER times for Mehndi and Barat (venues are real): replace with the real times */
+  /* PLACEHOLDER times for Mehndi and Barat (venues are real): replace with the real times, here and on the event cards */
   var D=[{n:'Mehndi',w:'Friday, 8 January',m:[[20,0,'Guests arrive','Manzar Farm House'],[21,30,'Dinner','Manzar Farm House']]},
-         {n:'Barat',w:'Saturday, 9 January',m:[[17,0,'Sehra bandi','At home'],[19,0,'Arrival of the Barat','De Flores Marquee, Johar Town'],[20,0,'Nikah','De Flores Marquee, Johar Town'],[21,30,'Dinner','De Flores Marquee, Johar Town']]},
+         {n:'Barat',w:'Saturday, 9 January',m:[[17,0,'Sehra bandi','At home'],[18,0,'Barat departs','From home'],[20,0,'Nikah','De Flores Marquee, Johar Town'],[21,30,'Dinner','De Flores Marquee, Johar Town']]},
          {n:'Walima',w:'Sunday, 10 January',m:[[19,0,'Reception of guests','Bahria Grand Marquee, Bahria Town'],[20,0,'Dinner','Served at the marquee']]}];
   var tk=$('ticks'),NS='http://www.w3.org/2000/svg';
   for(var i=0;i<60;i++){var l=document.createElementNS(NS,'path'),big=i%5===0;l.setAttribute('d','M110 '+(big?14:16)+'v'+(big?9:4));l.setAttribute('class',big?'tk big':'tk');l.setAttribute('transform','rotate('+i*6+' 110 110)');tk.appendChild(l)}
