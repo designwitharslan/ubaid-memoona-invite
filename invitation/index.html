@@ -238,7 +238,7 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
 .ev.mehndi{background:linear-gradient(180deg,#3f7d52,#235637);color:#f6e9c4}
 .ev.walima{background:linear-gradient(180deg,#f8dfd9,#edc2bc);color:#5a1226}
 .ev .u{font-size:calc(var(--u)*24);line-height:2.1}
-.ev h3{font:400 calc(var(--u)*44)/1 var(--script)}
+.ev h3{margin-top:calc(var(--u)*12);font:400 calc(var(--u)*44)/1 var(--script)}
 .ev dl{margin:calc(var(--u)*16) 0 0;display:grid;gap:calc(var(--u)*11)}
 .ev dt{font:400 calc(var(--u)*9)/1 var(--caps);letter-spacing:.24em;text-transform:uppercase;opacity:.75}
 .ev dd{margin:calc(var(--u)*4) 0 0;font-size:calc(var(--u)*15);line-height:1.35}
@@ -269,7 +269,7 @@ h2 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--go
     <article class="ev mehndi">
       <p class="u" lang="ur">مہندی</p><h3>Mehndi</h3>
       <p class="when">Friday · 8 January 2027</p>
-      <ul class="times"><li><time>8:00 pm</time><span>Guests arrive</span></li><li><time>9:30 pm</time><span>Dinner</span></li></ul>
+      <ul class="times"><li><time>8:00 pm</time><span>Arrival of guests</span></li><li><time>9:30 pm</time><span>Dinner</span></li></ul>
       <p class="where"><b>Manzar Farm House</b></p>
       <a href="https://maps.app.goo.gl/5ZhtjkKuXwk7ssHk8">View on map</a>
     </article>
@@ -552,7 +552,7 @@ var goEvent=(function(){
 /* timings: a clock whose hands swing to each moment of the chosen day */
 (function(){
   /* PLACEHOLDER times for Mehndi (venue is real): replace with the real times, here and on the event cards */
-  var D=[{n:'Mehndi',w:'Friday, 8 January',m:[[20,0,'Guests arrive','Manzar Farm House'],[21,30,'Dinner','Manzar Farm House']]},
+  var D=[{n:'Mehndi',w:'Friday, 8 January',m:[[20,0,'Arrival of guests','Manzar Farm House'],[21,30,'Dinner','Manzar Farm House']]},
          {n:'Walima',w:'Sunday, 10 January',m:[[19,0,'Reception of guests','Bahria Grand Marquee, Bahria Town'],[20,0,'Dinner','Served at the marquee']]}];
   var tk=$('ticks'),NS='http://www.w3.org/2000/svg';
   for(var i=0;i<60;i++){var l=document.createElementNS(NS,'path'),big=i%5===0;l.setAttribute('d','M110 '+(big?14:16)+'v'+(big?9:4));l.setAttribute('class',big?'tk big':'tk');l.setAttribute('transform','rotate('+i*6+' 110 110)');tk.appendChild(l)}
