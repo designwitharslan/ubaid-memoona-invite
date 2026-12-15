@@ -6,10 +6,10 @@ src=(root/'src'/'invitation.html').read_text()
 BLANK="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
 # name: (design, note, link-preview image, which evenings)
 VAR={'portrait':('e','A line portrait of the couple on ivory','og-portrait.jpg','all'),
-     'marble':('d','Marble design, all three evenings','og-marble.jpg','all'),
-     'walima':('d','Marble design, Walima only','og-walima-2.jpg','w'),
-     'mehndi-walima':('d','Marble design, Mehndi and Walima only (no Barat)','og-mehndi-walima-2.jpg','mw'),
-     'invitation':('d','Same Walima-only page at its older address','og-walima-2.jpg','w')}
+     'marble':('d','Marble design, all three evenings','og-three-days-3.jpg','all'),
+     'walima':('d','Marble design, Walima only','og-walima-3.jpg','w'),
+     'mehndi-walima':('d','Marble design, Mehndi and Walima only (no Barat)','og-mehndi-walima-3.jpg','mw'),
+     'invitation':('d','Same Walima-only page at its older address','og-walima-3.jpg','w')}
 def walima_only(h):
     """Leaves only the Walima on the page: card, calendar, clock, headings."""
     def rep(a,b,n=1):
@@ -96,7 +96,7 @@ for name in VAR:
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Ubaid weds Memoona · Wedding Invitation">
 <meta property="og:description" content="Mehndi, Barat and Walima, 8 to 10 January 2027, Lahore.">
-<meta property="og:image" content="__SITE__/og-marble.jpg">
+<meta property="og:image" content="__SITE__/og-three-days-3.jpg">
 <meta http-equiv="refresh" content="0; url=marble/">
 <link rel="icon" type="image/png" href="favicon.png">
 </head><body style="background:#3a0817;color:#f1dea6;font-family:serif;text-align:center;padding:40px">
