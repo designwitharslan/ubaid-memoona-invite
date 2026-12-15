@@ -8,6 +8,7 @@ BLANK="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=
 VAR={'portrait':('e','A line portrait of the couple on ivory','og-portrait.jpg','all'),
      'marble':('d','Marble design, all three evenings','og-marble.jpg','all'),
      'walima':('d','Marble design, Walima only','og-walima.jpg','w'),
+     'mehndi-walima':('d','Marble design, Mehndi and Walima only (no Barat)','og-mehndi-walima.jpg','mw'),
      'invitation':('d','Same Walima-only page at its older address','og-walima.jpg','w')}
 def walima_only(h):
     """Leaves only the Walima on the page: card, calendar, clock, headings."""
