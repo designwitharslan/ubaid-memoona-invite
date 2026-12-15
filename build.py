@@ -7,7 +7,8 @@ BLANK="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=
 # name: (design, note, link-preview image, which evenings)
 VAR={'portrait':('e','A line portrait of the couple on ivory','og-portrait.jpg','all'),
      'marble':('d','Marble design, all three evenings','og-marble.jpg','all'),
-     'invitation':('d','Marble design, Walima only','og-invitation.jpg','w')}
+     'walima':('d','Marble design, Walima only','og-walima.jpg','w'),
+     'invitation':('d','Same Walima-only page at its older address','og-walima.jpg','w')}
 def walima_only(h):
     """Leaves only the Walima on the page: card, calendar, clock, headings."""
     def rep(a,b,n=1):
