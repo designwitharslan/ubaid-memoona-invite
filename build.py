@@ -9,6 +9,9 @@ VAR={'portrait':('e','A line portrait of the couple on ivory','og-portrait.jpg',
      'marble':('d','Marble design, all three evenings','og-three-days-3.jpg','all'),
      'walima':('d','Marble design, Walima only','og-walima-3.jpg','w'),
      'mehndi-walima':('d','Marble design, Mehndi and Walima only (no Barat)','og-mehndi-walima-3.jpg','mw'),
+     'wedding':('d','All three evenings, fresh address for sharing','og-three-days-3.jpg','all'),
+     'mehndi-and-walima':('d','Mehndi and Walima, fresh address for sharing','og-mehndi-walima-3.jpg','mw'),
+     'walima-invitation':('d','Walima only, fresh address for sharing','og-walima-3.jpg','w'),
      'invitation':('d','Same Walima-only page at its older address','og-walima-3.jpg','w')}
 def walima_only(h):
     """Leaves only the Walima on the page: card, calendar, clock, headings."""
